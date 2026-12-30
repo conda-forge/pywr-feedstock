@@ -1,6 +1,6 @@
 {% set name = "pywr" %}
-{% set version = "1.32.0" %}
-{% set sha256 = "a534935bf20d48d80282f2e68578616b4320583d5e9c26ad7586389dc2174483" %}
+{% set version = "1.33.0" %}
+{% set sha256 = "6b71116d979ce089029b9dadca2000d85d6edf7abd37eb8c51c9602e11282fe1" %}
 
 package:
   name: {{ name|lower }}
